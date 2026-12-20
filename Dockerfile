@@ -1,4 +1,4 @@
-FROM ubuntu:26.04@sha256:065aa8626841f16057b78b027b464cd59c4fac36c204c72dcbf48d66f5fa8a96 AS build
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd AS build
 
 RUN apt update && \
     DEBIAN_FRONTEND=noninteractive \
@@ -48,7 +48,7 @@ ENV ZERO_AR_DATE=1
 RUN cmake --workflow docker
 
 
-FROM ubuntu:26.04@sha256:065aa8626841f16057b78b027b464cd59c4fac36c204c72dcbf48d66f5fa8a96
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
 ARG APP_HOME=/app
 ARG USERNAME=ubuntu
